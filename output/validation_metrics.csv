@@ -1,0 +1,4 @@
+approach,mae,rmse,r2
+mean_baseline,11.77,14.75,-0.06
+persistence,10.95,13.74,0.08
+linear_pipeline,9.14,11.48,0.36
